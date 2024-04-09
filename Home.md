@@ -33,7 +33,7 @@ Durante el montaje no hubo mayor complicación:
 ![Evidencia montaje 2](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/WhatsApp%20Image%202024-04-09%20at%205.59.45%20AM.jpeg)
 
 ### CodeSys
-Para el Desarrollo en Codesys de la simulación y HMI animado inicialmente se iban a usar varios timers TON para llevar el cambio entre estados, sin embargo, la salida de estos es de tipo TIME que es complicada de transformar en un tipo INT necesario para "animar" el HMI por lo que se optó por usar contadores CTU que funcionan con dicho tipo de variable y un reloj compuesto por un timer TP que emite pulsos cada 16 ms.
+Para el Desarrollo en Codesys de la simulación y HMI animado inicialmente se iban a usar varios timers [TON](https://help.codesys.com/webapp/ton;product=codesys;version=3.5.11.0) para llevar el cambio entre estados, sin embargo, la salida de estos es de tipo TIME que es complicada de transformar en un tipo INT necesario para ["animar"](https://help.codesys.com/webapp/_visu_configure_rotation_and_translation;product=core_visualization;version=3.5.11.0) el HMI por lo que se optó por usar contadores [CTU](https://help.codesys.com/webapp/ctu;product=codesys;version=3.5.11.0) que funcionan con dicho tipo de variable y un reloj compuesto por un timer [TP](https://help.codesys.com/webapp/tp;product=codesys;version=3.5.11.0) que emite pulsos cada 16 ms.
 
 La secuencia de acciones de La simulación es la siguiente
 
