@@ -37,6 +37,8 @@ Para el Desarrollo en Codesys de la simulación y HMI animado inicialmente se ib
 
 La secuencia de acciones de La simulación es la siguiente
 
+![diagrama_Acciones drawio](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/assets/71670329/1b8c939a-0a74-4c4e-984d-8d0da47cb3bc)
+
 ## Validación
 a continuación, se puede observar la validación del HMI en Codesys:
 
