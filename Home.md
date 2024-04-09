@@ -14,8 +14,15 @@ Tras analizar el problema Lo primero que hicimos fue buscar que soluciones ya se
 * botones de inicio pausa
 ## Desarrollo e implementación
 ## Validación
-a continuación, se puede observar la validación del HMI en Codesys
-[![image](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/miniatura_Codesys.webp](https://youtu.be/i72kwncpTdo)
+a continuación, se puede observar la validación del HMI en Codesys:
+
+
+[![image](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/miniatura_Codesys.webp)](https://youtu.be/i72kwncpTdo)
+
+
 y aquí el prototipo físico en funcionamiento
+
+
+https://github.com/Nicolasgosu/Automatizaci-n-parcial2/assets/71670329/0ef4a51b-9ff0-4042-a993-3875571b04c6
 
 
