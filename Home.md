@@ -23,6 +23,7 @@ a continuación, se puede observar la validación del HMI en Codesys:
 y aquí el prototipo físico en funcionamiento
 
 
-https://github.com/Nicolasgosu/Automatizaci-n-parcial2/assets/71670329/0ef4a51b-9ff0-4042-a993-3875571b04c6
+
+https://github.com/Nicolasgosu/Automatizaci-n-parcial2/assets/71670329/8d5e3ee8-9512-4749-aacb-a001add4929c
 
 
