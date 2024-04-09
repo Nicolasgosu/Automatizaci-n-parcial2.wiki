@@ -28,6 +28,8 @@ el mismo consta de un Latch para permitir el inicio y la interrupción de la act
 | Transportadora| %IQ0.1  | salida |    7     |
 | ir1| N/A  | interno |    N/A     |
 
+mas información de las direcciones físicas de Arduino en OpenPLC [Aqui](https://autonomylogic.com/docs/2-4-physical-addressing/)
+
 Durante el montaje no hubo mayor complicación:
 ![Evidencia montaje 1](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/WhatsApp%20Image%202024-04-09%20at%205.59.45%20AM%20(1).jpeg)
 ![Evidencia montaje 2](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/WhatsApp%20Image%202024-04-09%20at%205.59.45%20AM.jpeg)
