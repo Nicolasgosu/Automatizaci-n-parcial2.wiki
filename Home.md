@@ -13,6 +13,30 @@ Tras analizar el problema Lo primero que hicimos fue buscar que soluciones ya se
 * Controlador de motor l298 (que sirve de puente entre el Arduino y los motores que etiquetan)
 * botones de inicio pausa
 ## Desarrollo e implementación
+### Arduino y OpenPLC
+Para el Arduino se creó el siguiente código en lógica Ladder
+
+![Logica lader](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/logica%20lader%20p2.png)
+
+el mismo consta de un Latch para permitir el inicio y la interrupción de la actividad utilizando el relé interno ir1 y una interfaz HMI que consta de 2 botones, la lectura del Sensor infrarrojo que determina cuando los motores de la etiquetadora deben funcionar y mientras este activado se movera la cinta transportadora. Las entradas y salidas están Dispuestas de acuerdo a la siguiente tabla:
+| Variable | Ubicación | entrada o salida | pin de Arduino|
+|----------|-----------|------------------|---------------|
+| infrarrojo  | %IX0.0  | Entrada |    8     |
+| Start | %IX0.1  | Entrada |    2     |
+| Stop | %IX0.2  | Entrada |    3     |
+| motorEtiquetadora| %IQ0.0  | salida |    4     |
+| Transportadora| %IQ0.1  | salida |    7     |
+| ir1| N/A  | interno |    N/A     |
+
+Durante el montaje no hubo mayor complicación:
+![Evidencia montaje 1](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/WhatsApp%20Image%202024-04-09%20at%205.59.45%20AM%20(1).jpeg)
+![Evidencia montaje 2](https://github.com/Nicolasgosu/Automatizaci-n-parcial2/blob/main/WhatsApp%20Image%202024-04-09%20at%205.59.45%20AM.jpeg)
+
+### CodeSys
+Para el Desarrollo en Codesys de la simulación y HMI animado inicialmente se iban a usar varios timers TON para llevar el cambio entre estados, sin embargo, la salida de estos es de tipo TIME que es complicada de transformar en un tipo INT necesario para "animar" el HMI por lo que se optó por usar contadores CTU que funcionan con dicho tipo de variable y un reloj compuesto por un timer TP que emite pulsos cada 16 ms.
+
+La secuencia de acciones de La simulación es la siguiente
+
 ## Validación
 a continuación, se puede observar la validación del HMI en Codesys:
 
